@@ -1,5 +1,5 @@
 /* 공사페이 PWA 서비스워커 — 네트워크 우선(문서) + 아이콘·매니페스트 캐시 */
-const CACHE = 'gongsapay-pwa-v23-green-locked-2slot-30s-2char-legal-grantpop-guide15-videofix-shinhanstyle-cleanhome-togglepoint-shortfit-ctatext-homebalance-legalfullscreen-fillableforms-contractno';
+const CACHE = 'gongsapay-pwa-v24-green-locked-2slot-30s-2char-legal-grantpop-guide15-videofix-shinhanstyle-cleanhome-togglepoint-shortfit-ctatext-homebalance-legalfullscreen-fillableforms-contractno-video24';
 const ASSETS = [
   './',
   './index.html',
@@ -10,8 +10,8 @@ const ASSETS = [
   './icon-512.png',
   './icon-maskable-192.png',
   './icon-maskable-512.png',
-  './assets/gongsapay-guide-30s.mp4',
-  './assets/gongsapay-guide-15s.mp4'
+  './assets/gongsapay-guide-30s.mp4?v=24',
+  './assets/gongsapay-guide-15s.mp4?v=24'
 ];
 
 self.addEventListener('install', (e) => {

@@ -1,5 +1,5 @@
 /* 공사페이 PWA 서비스워커 — 네트워크 우선(문서) + 아이콘·매니페스트 캐시 */
-const CACHE = 'gongsapay-pwa-v21-green-locked-2slot-30s-2char-legal-grantpop-guide15-videofix-shinhanstyle-cleanhome-togglepoint-shortfit-ctatext-homebalance-legalfullscreen';
+const CACHE = 'gongsapay-pwa-v22-green-locked-2slot-30s-2char-legal-grantpop-guide15-videofix-shinhanstyle-cleanhome-togglepoint-shortfit-ctatext-homebalance-legalfullscreen-fillableforms';
 const ASSETS = [
   './',
   './index.html',
